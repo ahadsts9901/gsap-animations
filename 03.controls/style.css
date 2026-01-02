@@ -1,0 +1,32 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+
+body{
+    width: 100vw;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-family: sans-serif;
+}
+
+.ball{
+    width: 60px;
+    height: 60px;
+    background-color: brown;
+    border-radius: 100%;
+    position: absolute;
+    bottom: 1em;
+    z-index: 10;
+}
+
+.shadow{
+    width: 60px;
+    height: 20px;
+    border-radius: 100%;
+    background-color: rgba(0, 0, 0, 0.1);
+    position: absolute;
+    bottom: 1em;
+}

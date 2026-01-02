@@ -1,0 +1,39 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+
+body{
+    width: 100vw;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 1em;
+    font-family: sans-serif;
+}
+
+div{
+    text-transform: uppercase;
+    width: 100px;
+    padding: 1em;
+    text-align: center;
+    color: white;
+    border-radius: 10px;
+}
+
+.bounce{
+    background-color: salmon;
+}
+
+.circle{
+    background-color: slateblue;
+}
+
+.steps{
+    background-color: saddlebrown;
+}
+
+.power{
+    background-color: yellowgreen;
+}
